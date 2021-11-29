@@ -1,19 +1,19 @@
 ## Copied from [https://glitch.com/edit/#!/tortoiseshell-silken-stranger](https://glitch.com/edit/#!/tortoiseshell-silken-stranger)
 ### Examples:
-<https://tortoiseshell-silken-stranger.glitch.me/d3_ex_bar.html>  
-<https://tortoiseshell-silken-stranger.glitch.me/d3_ex_svg.html>  
-<https://tortoiseshell-silken-stranger.glitch.me/d3cities.html>  
-<https://tortoiseshell-silken-stranger.glitch.me/d3csv.html>  
-<https://tortoiseshell-silken-stranger.glitch.me/d3json.html>  
-<https://tortoiseshell-silken-stranger.glitch.me/d3weatherAUS.html>  
-<https://tortoiseshell-silken-stranger.glitch.me/dreams.html>  
-<https://tortoiseshell-silken-stranger.glitch.me/f2c.html>  
-<https://tortoiseshell-silken-stranger.glitch.me/hello_ag_grid.html>  
-<https://tortoiseshell-silken-stranger.glitch.me/hello_glitch.html>  
-<https://tortoiseshell-silken-stranger.glitch.me/hello_powerbi.html>  
-<https://tortoiseshell-silken-stranger.glitch.me/index.html>  
-<https://tortoiseshell-silken-stranger.glitch.me/jquery_ex.html>  
-<https://tortoiseshell-silken-stranger.glitch.me/my_reputation.html>  
-<https://tortoiseshell-silken-stranger.glitch.me/onresize_ex.html>  
-<https://tortoiseshell-silken-stranger.glitch.me/table_ex.html>  
-<https://tortoiseshell-silken-stranger.glitch.me/titanic_ag_grid.html>  
+[D3 bar chart](https://tortoiseshell-silken-stranger.glitch.me/d3_ex_bar.html)  
+[D3 SVG](https://tortoiseshell-silken-stranger.glitch.me/d3_ex_svg.html)  
+[D3 table created from SQL query](https://tortoiseshell-silken-stranger.glitch.me/d3cities.html)  
+[D3 table created from CSV](https://tortoiseshell-silken-stranger.glitch.me/d3csv.html)  
+[D3 table created from JSON](https://tortoiseshell-silken-stranger.glitch.me/d3json.html)  
+[D3 large table created from CSV](https://tortoiseshell-silken-stranger.glitch.me/d3weatherAUS.html)  
+[Editable wish list](https://tortoiseshell-silken-stranger.glitch.me/dreams.html)  
+[Convert from Fahrenheit to Celsius](https://tortoiseshell-silken-stranger.glitch.me/f2c.html)  
+[Angular grid - 1](https://tortoiseshell-silken-stranger.glitch.me/hello_ag_grid.html)  
+[Simple web page with picture](https://tortoiseshell-silken-stranger.glitch.me/hello_glitch.html)   
+[PowerBI in frame](https://tortoiseshell-silken-stranger.glitch.me/hello_powerbi.html)  
+[Simple JS example](https://tortoiseshell-silken-stranger.glitch.me/index.html)  
+[jQuery example](https://tortoiseshell-silken-stranger.glitch.me/jquery_ex.html)  
+[My Stack Overflow reputation snapshot](https://tortoiseshell-silken-stranger.glitch.me/my_reputation.html)  
+[Page resize callback](https://tortoiseshell-silken-stranger.glitch.me/onresize_ex.html)  
+[Editable table example](https://tortoiseshell-silken-stranger.glitch.me/table_ex.html)  
+[Angular grid - 2](https://tortoiseshell-silken-stranger.glitch.me/titanic_ag_grid.html)  
