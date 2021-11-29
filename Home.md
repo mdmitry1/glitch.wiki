@@ -1,5 +1,5 @@
-# Copied from [https://glitch.com/edit/#!/tortoiseshell-silken-stranger](https://glitch.com/edit/#!/tortoiseshell-silken-stranger)
-## Examples:
+## Copied from [https://glitch.com/edit/#!/tortoiseshell-silken-stranger](https://glitch.com/edit/#!/tortoiseshell-silken-stranger)
+### Examples:
 <https://tortoiseshell-silken-stranger.glitch.me/d3_ex_bar.html>  
 <https://tortoiseshell-silken-stranger.glitch.me/d3_ex_svg.html>  
 <https://tortoiseshell-silken-stranger.glitch.me/d3cities.html>  
